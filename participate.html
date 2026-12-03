@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="Активность фан-проекта Аватарский Kliptok. Получай задания, выполняй их и зарабатывай ТокКоины!">
+  <title>Участвовать — ТокКлип</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+<header class="topbar">
+  <a class="brand" href="index.html" aria-label="ТокКлип — на главную">
+    <span class="brand-mark">ТК</span><span>Ток<span class="accent">Клип</span></span>
+  </a>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <a data-page="index.html" href="index.html">Главная</a>
+    <a data-page="participate.html" href="participate.html">Участвовать</a>
+    <a data-page="rules.html" href="rules.html">Правила</a>
+    <a data-page="rewards.html" href="rewards.html">Награды</a>
+    <a data-page="faq.html" href="faq.html">Вопросы</a>
+  </nav>
+  <a class="top-link" href="https://vk.ru/avatariagame_kt" target="_blank" rel="noopener">Группа проекта ↗</a>
+</header>
+<main class="page-main">
+<section class="page-intro">
+  <p class="eyebrow"><span class="eyebrow-dot"></span> ТЕКУЩАЯ АКТИВНОСТЬ</p>
+  <h1>Участвуй <span class="gradient">в клипе</span></h1>
+  <p class="lead">Посмотри активный клип, получи своё задание и отправь ссылку на выполнение.</p>
+</section>
+<section class="section participate-section" id="participate">
+      <div class="section-heading"><div><p class="eyebrow">ТЕКУЩАЯ АКТИВНОСТЬ</p><h2>Участвуй в клипе</h2><p class="section-intro">Следи за публикациями в официальной группе игры «Аватария».</p></div><span id="clip-status" class="status-pill muted"><i></i> Проверяем статус…</span></div>
+      <article class="clip-card">
+        <div class="clip-art"><span>▶</span><small>AVATARIA CLIP</small></div>
+        <div class="clip-info"><p class="card-kicker">АКТИВНЫЙ КЛИП</p><h3 id="clip-title">Загружаем текущий клип</h3><p id="clip-description">Информация об активной активности появится здесь.</p><a id="clip-link" class="text-link hidden" href="#" target="_blank" rel="noopener">Открыть клип ВКонтакте ↗</a></div>
+      </article>
+      <div class="timer-card" id="timer-card"><div class="timer-copy"><span class="timer-icon">◷</span><div><strong>Время на участие</strong><p id="timer-caption">Приём задания и отправка ссылки доступны в течение 3 часов после публикации клипа.</p></div></div><div class="timer" id="clip-countdown" aria-live="polite"><span>— — : — — : — —</span><small>до окончания</small></div></div>
+
+      <div class="participate-card">
+        <div class="participate-title"><div><p class="eyebrow">ТВОЁ ЗАДАНИЕ</p><h3>Получи свою миссию</h3></div><span class="random-tag">✦ Случайный выбор</span></div>
+        <p class="muted-text">Обязательно посмотри клип перед получением задания. Введи числовой VK ID своего личного аккаунта.</p>
+        <form id="task-form">
+          <label for="vk-id">Твой VK ID</label>
+          <div class="input-row"><input id="vk-id" name="vkId" inputmode="numeric" autocomplete="off" placeholder="Например, 123456789" required><button class="button button-primary" type="submit" id="task-button">Получить задание <span>→</span></button></div>
+        </form>
+        <div class="form-hint">На один VK ID и один клип выдаётся только одно задание. Заменить его нельзя.</div>
+        <div id="task-result" class="result hidden" aria-live="polite"></div>
+      </div>
+    </section></main>
+<footer>
+  <a class="brand footer-brand" href="index.html"><span class="brand-mark">ТК</span><span>Ток<span class="accent">Клип</span></span></a>
+  <span>Активность фан-проекта «Аватарский Kliptok»</span>
+  <a href="#top">Наверх ↑</a>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
